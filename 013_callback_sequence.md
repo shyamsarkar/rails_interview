@@ -1,10 +1,8 @@
 # Rails Callbacks – Questions & Answers
 
----
-Callbacks are methods that run automatically at specific points in an object’s lifecycle
-— like before saving, after updating, or before deleting a record.
+Callbacks are methods that run automatically at specific points in an ActiveRecord object's lifecycle, such as before or after creating, updating, saving, or destroying a record.
 
-Callbacks = automatic methods triggered during create/update/destroy lifecycle
+**In short:** Callbacks are automatic methods triggered during the create, update, and destroy lifecycle of an ActiveRecord object.
 
 ## Q1. What is the callback sequence when creating an object in Rails?
 
